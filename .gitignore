@@ -1,0 +1,17 @@
+# Ignore generated logs and reports (runtime artifacts)
+logs/
+reports/
+
+# Ignore compressed archives
+*.gz
+*.zip
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore editor files
+.vscode/
+.idea/
+*.swp
+*.swo
